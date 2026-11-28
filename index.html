@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Game Memories</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; background: #f9fafb; }
+    .card { background: #ffffff; padding: 32px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    h1 { font-size: 1.8rem; margin-top: 0; color: #111827; }
+    h2 { font-size: 1.2rem; margin-top: 24px; color: #1f2937; }
+    .lang-switch { margin-bottom: 24px; }
+    .lang-switch button { padding: 8px 14px; border: 1px solid #d1d5db; background: #fff; border-radius: 6px; cursor: pointer; font-weight: 600; margin-right: 8px; }
+    .lang-switch button.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+    .hidden { display: none; }
+    footer { margin-top: 32px; font-size: 0.9rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="lang-switch">
+      <button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <div id="content-ru">
+      <h1>Политика конфиденциальности</h1>
+      <p><strong>Разработчик:</strong> Game Memories<br>
+      <strong>Дата обновления:</strong> 28 ноября 2026 г.</p>
+
+      <h2>1. Общие положения</h2>
+      <p>Настоящая Политика конфиденциальности описывает, как мобильные игры и приложения студии <strong>Game Memories</strong> (включая, но не ограничиваясь: «Азул: Мастер Мозаики», «Словопад», «Клик-клак», «Лоскутки», «Маджонг Дуэль», «BLOCK BOOM» и другие проекты) обрабатывают информацию пользователей.</p>
+
+      <h2>2. Сбор и использование данных</h2>
+      <p>Наши игры разработаны с уважением к вашей приватности. Мы <strong>не собираем, не храним и не передаём</strong> ваши персональные данные (имя, адрес, номер телефона, фотографии или контакты) на собственные серверы.</p>
+      <p>Игровой прогресс, настройки звука и локальная статистика сохраняются исключительно на вашем устройстве.</p>
+
+      <h2>3. Сторонние сервисы</h2>
+      <p>В некоторых приложениях могут использоваться стандартные сервисы платформы Google Play (например, Google Play Services для корректной работы приложения или отображения рекламы через сертифицированные рекламные сети, если в конкретной игре предусмотрена реклама). Эти сервисы могут обрабатывать технические идентификаторы устройства (например, Advertising ID) в соответствии с их собственными политиками конфиденциальности.</p>
+
+      <h2>4. Конфиденциальность детей</h2>
+      <p>Наши приложения не предназначены для преднамеренного сбора персональных данных детей. Если вы считаете, что ваш ребёнок предоставил какую-либо информацию, пожалуйста, свяжитесь с нами для её немедленного удаления.</p>
+
+      <h2>5. Контакты</h2>
+      <p>По всем вопросам, связанным с политикой конфиденциальности, вы можете обратиться к разработчику <strong>Game Memories</strong> через контактный email, указанный на странице приложения в Google Play.</p>
+    </div>
+
+    <div id="content-en" class="hidden">
+      <h1>Privacy Policy</h1>
+      <p><strong>Developer:</strong> Game Memories<br>
+      <strong>Last updated:</strong> November 28, 2026</p>
+
+      <h2>1. Overview</h2>
+      <p>This Privacy Policy explains how mobile games and applications published by <strong>Game Memories</strong> (including, but not limited to: Azul: Master of Mosaics, Slovopad, Klik-Klack, Loskutki, Mahjong Duel, BLOCK BOOM, and other titles) handle user information.</p>
+
+      <h2>2. Data Collection and Usage</h2>
+      <p>We respect your privacy. We <strong>do not collect, store, or transmit</strong> your personal data (such as your name, address, phone number, photos, or contacts) to our own servers.</p>
+      <p>Game progress, audio preferences, and local statistics are stored locally on your device.</p>
+
+      <h2>3. Third-Party Services</h2>
+      <p>Some applications may use standard Google Play Services or certified advertising SDKs (if ads are enabled in a specific title). These third-party services may process technical device identifiers (such as the Advertising ID) in accordance with their own privacy policies.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Our applications do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us so we can take appropriate action.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>If you have any questions regarding this Privacy Policy, please contact <strong>Game Memories</strong> using the developer email listed on the Google Play store page.</p>
+    </div>
+
+    <footer>© 2026 Game Memories. All rights reserved.</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-ru').classList.toggle('hidden', lang !== 'ru');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
